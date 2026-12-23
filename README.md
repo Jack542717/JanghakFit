@@ -90,6 +90,31 @@ Notion의 요구사항 명세서와 수정된 기능 명세서에서 기능의 �
 - 팀원의 의견과 실제 구현 가능성을 고려해 장학금 추천, 자격 판정, 판정 근거 제공을 핵심 기능으로 우선순위를 조율했습니다.
 - 기획·프론트엔드 최종 발표 자료를 제작했습니다.
 
+#### 실제 Notion 기획 문서 발췌
+
+![기능 명세서의 개발 범위, 담당 영역, 화면 및 MVP 우선순위](docs/images/07-mvp-priority-excerpt.jpg)
+
+*기능별 관련 화면, 구현 범위, Frontend·Backend·Database 담당 영역 및 우선순위를 명세한 실제 기획 문서의 일부입니다.*
+
+<details>
+<summary>요구사항 명세서 · 기능 목록 · 세부 기능 명세 화면 보기</summary>
+
+**요구사항 명세서 — 회원가입 요구사항 사례**
+
+![회원가입 요구사항 및 세부 정책](docs/images/04-requirements-excerpt.jpg)
+
+**기능 목록 — 기능 ID와 서비스 영역 분류**
+
+![주요 기능 목록 발췌](docs/images/05-feature-list-excerpt.jpg)
+
+**기능 명세서 — 상세 동작, 기획 기준, 필요 데이터**
+
+![세부 기능 명세 발췌](docs/images/06-functional-spec-excerpt.jpg)
+
+</details>
+
+[기획 산출물 및 개발 연결 사례 전체 보기](docs/planning.md)
+
 #### 기획 요구사항을 실제 개발로 연결한 사례
 
 | 기획 기준 | 프론트엔드 구현 | 대표 커밋 |

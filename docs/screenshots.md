@@ -20,4 +20,11 @@
 
 대학 장학금 특화 수준과 지원 자격 판정 심도를 기준으로 장학핏의 차별화 방향을 시각화했습니다. 정성적 분석 자료이며 계량 지표에 따른 순위는 아닙니다.
 
+## 4. 실제 Notion 기획 문서 발췌
+
+- [요구사항 명세서 화면](images/04-requirements-excerpt.jpg)
+- [기능 목록 화면](images/05-feature-list-excerpt.jpg)
+- [세부 기능 명세 화면](images/06-functional-spec-excerpt.jpg)
+- [MVP 우선순위와 담당 영역 화면](images/07-mvp-priority-excerpt.jpg)
+
 [기획 산출물 상세](planning.md) · [README로 돌아가기](../README.md)
