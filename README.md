@@ -20,7 +20,21 @@
 
 *가천대학교 학생을 대상으로 장학핏의 주요 기능을 소개하고 회원가입·로그인으로 연결하는 사용자 메인 화면입니다.*
 
-[구현 화면 및 기획 자료 모아보기](docs/screenshots.md)
+### 추천 결과 — TOP 3 및 자격 판정
+
+![장학금 TOP 3 추천, 적격성 상태별 집계, 필터 및 적합도](docs/images/09-top3-results.webp)
+
+*2026.12.06 프로젝트 통합 테스트 당시 캡처. TOP 3 카드, 조건 충족도, 판정 상태별 필터 및 분석 제외 공고 안내를 보여줍니다. 화면의 공고 건수와 판정 수치는 당시 테스트 데이터 기준입니다.*
+
+### 주요 사용자 화면
+
+| 학생 정보 입력 | 마감 캘린더 |
+| :---: | :---: |
+| <img src="docs/images/08-student-profile.webp" alt="학생 정보 입력 및 자격 판정 기준 안내" width="100%"> | <img src="docs/images/10-deadline-calendar.webp" alt="마감 캘린더 및 개인별 공고 일정 확인" width="100%"> |
+| 캠퍼스·학과·학년·학점 입력과 판정 상태 안내 (로컬 Mock 시연) | 마감일·D-day·북마크 공고 조회 (2026.12.10 프로젝트 테스트) |
+
+[공고별 조건 충족도 상세 화면 및 전체 구현 화면·기획 자료](docs/screenshots.md)
+
 
 ### 소스코드 및 개인 기여
 
@@ -244,10 +258,13 @@ flowchart TD
 git clone --branch feature/integrate-final https://github.com/f5-dev-team/frontend.git
 cd frontend
 npm ci
+printf 'VITE_USE_MOCK=true\n' > .env.local
 npm run dev
 ```
 
-Vite가 요구하는 Node.js 버전과 환경변수는 원본 저장소의 `package.json` 및 `.env.example`을 참고합니다. 원본 환경 설정은 Mock API와 실제 서버를 구분하며, 프로젝트 후반에 추가된 일부 API는 기존 Mock에서 완전히 지원되지 않을 수 있습니다. 실제 서버 연동에는 팀이 승인한 백엔드 환경이 필요합니다.
+Windows PowerShell에서는 `npm.cmd ci`, `Set-Content .env.local "VITE_USE_MOCK=true"`, `npm.cmd run dev`로 실행할 수 있습니다. Vite가 요구하는 Node.js 버전은 원본 저장소의 `package.json` 및 잠금 파일의 엔진 조건을 참고합니다.
+
+원본 프론트엔드의 Mock API를 사용하면 백엔드 서버 없이 기본 인증·학생 정보 화면을 시연할 수 있습니다. 프로젝트 후반에 추가된 TOP 3 및 개인별 공고 관리 등 일부 API는 기존 Mock에서 지원되지 않습니다. 실제 서버 연동에는 팀이 승인한 백엔드 환경이 필요합니다.
 
 ```bash
 npm run build
